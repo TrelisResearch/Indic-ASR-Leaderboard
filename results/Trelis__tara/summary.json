@@ -1,0 +1,91 @@
+{
+  "model": "trelis-tara",
+  "model_id": "Trelis/tara",
+  "is_api": false,
+  "results": {
+    "vaani": {
+      "hindi": {
+        "wer": 13.63,
+        "cer": 8.85,
+        "wer_raw": 23.41,
+        "cer_raw": 13.78,
+        "rtfx": 36.99,
+        "num_samples": 5050,
+        "audio_hours": 10.9052,
+        "lang": "hi"
+      },
+      "english": {
+        "wer": 5.77,
+        "cer": 2.78,
+        "wer_raw": 19.38,
+        "cer_raw": 6.52,
+        "rtfx": 62.31,
+        "num_samples": 2118,
+        "audio_hours": 2.8565,
+        "lang": "en"
+      }
+    },
+    "ringg_asr": {
+      "commonvoice": {
+        "wer": 12.43,
+        "cer": 7.25,
+        "wer_raw": 16.91,
+        "cer_raw": 9.33,
+        "rtfx": 43.22,
+        "num_samples": 1727,
+        "audio_hours": 2.4617,
+        "lang": "hi"
+      },
+      "fleurs": {
+        "wer": 10.51,
+        "cer": 6.23,
+        "wer_raw": 14.26,
+        "cer_raw": 8.13,
+        "rtfx": 42.34,
+        "num_samples": 418,
+        "audio_hours": 1.3423,
+        "lang": "hi"
+      },
+      "indictts": {
+        "wer": 9.49,
+        "cer": 4.46,
+        "wer_raw": 26.26,
+        "cer_raw": 12.36,
+        "rtfx": 22.42,
+        "num_samples": 100,
+        "audio_hours": 0.2101,
+        "lang": "hi"
+      },
+      "kathbath": {
+        "wer": 9.35,
+        "cer": 4.94,
+        "wer_raw": 16.42,
+        "cer_raw": 8.3,
+        "rtfx": 40.46,
+        "num_samples": 1929,
+        "audio_hours": 2.9985,
+        "lang": "hi"
+      },
+      "kathbath_noisy": {
+        "wer": 10.8,
+        "cer": 6.07,
+        "wer_raw": 18.05,
+        "cer_raw": 9.54,
+        "rtfx": 41.17,
+        "num_samples": 1929,
+        "audio_hours": 2.9985,
+        "lang": "hi"
+      },
+      "mucs": {
+        "wer": 10.79,
+        "cer": 5.16,
+        "wer_raw": 19.85,
+        "cer_raw": 9.98,
+        "rtfx": 40.68,
+        "num_samples": 3897,
+        "audio_hours": 5.4907,
+        "lang": "hi"
+      }
+    }
+  }
+}

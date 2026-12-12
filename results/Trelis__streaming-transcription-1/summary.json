@@ -1,0 +1,91 @@
+{
+  "model": "trelis-streaming-transcription-1",
+  "model_id": "Trelis/streaming-transcription-1",
+  "is_api": false,
+  "results": {
+    "vaani": {
+      "hindi": {
+        "wer": 21.96,
+        "cer": 26.43,
+        "wer_raw": 30.16,
+        "cer_raw": 29.36,
+        "rtfx": 70.33,
+        "num_samples": 5050,
+        "audio_hours": 10.9052,
+        "lang": "hi"
+      },
+      "english": {
+        "wer": 8.63,
+        "cer": 4.41,
+        "wer_raw": 22.12,
+        "cer_raw": 8.23,
+        "rtfx": 168.66,
+        "num_samples": 2118,
+        "audio_hours": 2.8565,
+        "lang": "en"
+      }
+    },
+    "ringg_asr": {
+      "commonvoice": {
+        "wer": 23.48,
+        "cer": 17.27,
+        "wer_raw": 30.68,
+        "cer_raw": 20.94,
+        "rtfx": 106.9,
+        "num_samples": 1727,
+        "audio_hours": 2.4617,
+        "lang": "hi"
+      },
+      "fleurs": {
+        "wer": 16.09,
+        "cer": 12.41,
+        "wer_raw": 23.16,
+        "cer_raw": 15.75,
+        "rtfx": 71.36,
+        "num_samples": 418,
+        "audio_hours": 1.3423,
+        "lang": "hi"
+      },
+      "indictts": {
+        "wer": 17.5,
+        "cer": 11.04,
+        "wer_raw": 28.97,
+        "cer_raw": 16.86,
+        "rtfx": 34.89,
+        "num_samples": 100,
+        "audio_hours": 0.2101,
+        "lang": "hi"
+      },
+      "kathbath": {
+        "wer": 13.98,
+        "cer": 8.6,
+        "wer_raw": 21.87,
+        "cer_raw": 12.44,
+        "rtfx": 102.06,
+        "num_samples": 1929,
+        "audio_hours": 2.9985,
+        "lang": "hi"
+      },
+      "kathbath_noisy": {
+        "wer": 16.78,
+        "cer": 11.48,
+        "wer_raw": 24.29,
+        "cer_raw": 15.19,
+        "rtfx": 101.94,
+        "num_samples": 1929,
+        "audio_hours": 2.9985,
+        "lang": "hi"
+      },
+      "mucs": {
+        "wer": 20.01,
+        "cer": 12.16,
+        "wer_raw": 28.39,
+        "cer_raw": 16.77,
+        "rtfx": 99.04,
+        "num_samples": 3897,
+        "audio_hours": 5.4907,
+        "lang": "hi"
+      }
+    }
+  }
+}

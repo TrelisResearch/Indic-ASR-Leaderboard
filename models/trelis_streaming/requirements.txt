@@ -1,0 +1,17 @@
+# Installed per-model: uv pip install --torch-backend=auto -r requirements.txt
+numpy
+scipy
+soundfile
+regex
+rapidfuzz
+pandas
+tabulate
+tqdm
+requests
+datasets>=2.19
+huggingface_hub
+safetensors
+torch
+torchaudio
+git+https://github.com/huggingface/transformers.git@a696f2bf3cdce6dbefaa2cfbfe4db7ccb2bd0b2d
+accelerate

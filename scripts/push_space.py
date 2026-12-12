@@ -32,6 +32,8 @@ SIZES = {
     "bharatgenai/Shrutam-2": 1.91e9,
     "bodhan-ai/indic-transcribe-core": 1.22e9,
     "shunyalabs/zero-stt-hinglish": 764e6,
+    "Trelis/streaming-transcription-1": 2.03e9,
+    "Trelis/tara": 1.54e9,
 }
 SPACE_README = """---
 title: Indic ASR Leaderboard

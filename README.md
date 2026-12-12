@@ -50,6 +50,8 @@ Each `models/<name>/` folder has exactly two files: `run_eval.py` (inference) an
 | `pingala` | [shunyalabs/zero-stt-hinglish](https://huggingface.co/shunyalabs/zero-stt-hinglish) (Whisper-medium fine-tune) | hi en |
 | `chiraiya` | [Aditya02/chiraiya-grpo](https://huggingface.co/Aditya02/chiraiya-grpo) | hi |
 | `sravaani` | [ARTPARK-IISc/SraVaani-1.0](https://huggingface.co/ARTPARK-IISc/SraVaani-1.0) | 65 |
+| `trelis_streaming` | [Trelis/streaming-transcription-1](https://huggingface.co/Trelis/streaming-transcription-1) (480 ms causal streaming ASR) | hi en |
+| `trelis_tara` | [Trelis/tara](https://huggingface.co/Trelis/tara) (Whisper large-v3 fine-tune for Hindi/Hinglish and Indian English) | hi en |
 | `openai_api` | any OpenAI-compatible transcription API | example of an API model |
 
 Several of these are gated; accept their terms with the account behind `HF_TOKEN`.
